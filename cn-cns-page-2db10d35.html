@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简明指南 · 极速电竞</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f9fafb;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #1a1f2b;
+            line-height: 1.7;
+            padding: 2rem 1.5rem 3rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 680px;
+            width: 100%;
+        }
+
+        .hero-note {
+            font-size: 0.85rem;
+            color: #7d8599;
+            letter-spacing: 0.03em;
+            margin-bottom: 1.8rem;
+            border-left: 2px solid #d0d4dd;
+            padding-left: 1rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            margin-bottom: 0.4rem;
+            color: #0f141e;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #4b5368;
+            margin-bottom: 2.8rem;
+            border-bottom: 1px solid #e2e6ed;
+            padding-bottom: 1.2rem;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            color: #0f141e;
+            letter-spacing: -0.01em;
+        }
+
+        p {
+            margin-bottom: 1.3rem;
+            font-size: 1rem;
+            color: #1f2538;
+        }
+
+        .intro-sentence {
+            font-size: 1.1rem;
+            background: #ffffff;
+            padding: 1.5rem 1.8rem;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.02), 0 4px 12px rgba(0,0,0,0.03);
+            margin-bottom: 2rem;
+            border: 1px solid #edf0f5;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 2.5rem 0;
+        }
+
+        .feature-list li {
+            padding: 0.85rem 1.2rem;
+            background: #ffffff;
+            border-radius: 10px;
+            margin-bottom: 0.6rem;
+            border-left: 3px solid #b9c1d0;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+            font-size: 0.98rem;
+            display: flex;
+            gap: 0.7rem;
+            align-items: baseline;
+        }
+
+        .feature-list li::before {
+            content: "–";
+            color: #7d8599;
+            font-weight: 300;
+            flex-shrink: 0;
+        }
+
+        .card-scenario {
+            background: #ffffff;
+            padding: 1.6rem 1.8rem;
+            border-radius: 16px;
+            border: 1px solid #e8ecf3;
+            margin: 2rem 0 2.2rem;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .card-scenario p:last-child {
+            margin-bottom: 0;
+        }
+
+        .reminder-box {
+            background: #f3f5fa;
+            padding: 1.4rem 1.8rem;
+            border-radius: 14px;
+            font-size: 0.95rem;
+            border: 1px solid #e2e6ef;
+            margin: 2rem 0 1.8rem;
+        }
+
+        .reminder-box strong {
+            font-weight: 600;
+            color: #0f141e;
+        }
+
+        .faq-summary {
+            margin: 2.4rem 0 2.2rem;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid #e2e6ed;
+            padding: 0.9rem 0;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-q {
+            font-weight: 500;
+            font-size: 0.98rem;
+            color: #0f141e;
+            margin-bottom: 0.2rem;
+        }
+
+        .faq-a {
+            font-size: 0.92rem;
+            color: #4b5368;
+            line-height: 1.6;
+        }
+
+        .ending-note {
+            font-size: 0.95rem;
+            color: #4b5368;
+            border-top: 1px solid #e2e6ed;
+            padding-top: 2rem;
+            margin-top: 2.2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 0.8rem;
+        }
+
+        a {
+            color: #1f3a6b;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.15s ease;
+        }
+
+        a:hover {
+            border-bottom-color: #1f3a6b;
+        }
+
+        .link-embed {
+            white-space: nowrap;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 1.5rem 1rem 2.5rem;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            .intro-sentence {
+                padding: 1.2rem 1.3rem;
+            }
+            .feature-list li {
+                padding: 0.7rem 1rem;
+            }
+            .card-scenario,
+            .reminder-box {
+                padding: 1.2rem 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero-note">/ 一份简明指南</div>
+        <h1>极速电竞·访问要点</h1>
+        <div class="subhead">从场景到习惯，快速定位你需要的信息</div>
+
+        <div class="intro-sentence">
+            如果你对高速对战、低延迟环境或赛事信息有明确需求，<a href="https://cn-cns-jisu.com" class="link-embed">极速电竞</a> 是一个值得了解的选项。
+        </div>
+
+        <p>无论是匹配场景的反馈节奏，还是成绩追踪的直观程度，这个平台在基础体验上做了不少针对性优化。下文从访问准备、功能特点、常见疑问三个层面梳理，方便你快速判断是否契合自己的使用方式。</p>
+
+        <h2>功能特点速览</h2>
+        <ul class="feature-list">
+            <li>实时对局数据与历史记录并排展示，便于横向对比自身表现</li>
+            <li>界面信息密度可调，玩家可根据设备与阅读偏好切换视图</li>
+            <li>赛事日程与结果以时间线形式组织，减少跳转层级</li>
+            <li>部分统计模块支持批量导出，适合深度分析或归档</li>
+        </ul>
+
+        <div class="card-scenario">
+            <p><strong>一个典型使用场景：</strong><br>
+            你刚结束一局对抗，想快速查看本场伤害曲线、技能命中率以及过去五场的趋势。在 <a href="https://cn-cns-jisu.com" class="link-embed">极速电竞</a> 内，这些数据通常集中在同一面板，省去反复切换页面的步骤。如果同时关注多个赛事，也可以将感兴趣的系列加入跟踪列表，主页会自动聚合相关动态。</p>
+        </div>
+
+        <h2>访问前提醒</h2>
+        <div class="reminder-box">
+            <strong>几点说明：</strong><br>
+            • 平台不要求注册即可浏览大部分赛事信息与公共数据，部分个性化功能需创建账号<br>
+            • 移动端与桌面端的布局有差异，建议在主力设备上试浏览一次<br>
+            • 比赛回放与直播链接指向第三方源，平台仅做聚合整理<br>
+            • 数据更新时间依赖上游接口，竞技高峰时段可能有数分钟延迟
+        </div>
+
+        <h2>常见疑问摘要</h2>
+        <div class="faq-summary">
+            <div class="faq-item">
+                <div class="faq-q">是否支持多语言界面？</div>
+                <div class="faq-a">当前以中文为主，部分赛事名称保留英文缩写。未来版本计划加入语言切换。</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">数据导出格式有哪些？</div>
+                <div class="faq-a">支持 CSV 与 JSON，部分统计模块提供 PDF 摘要。</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">如何反馈数据异常或功能建议？</div>
+                <div class="faq-a">网站底部设有反馈入口，或通过官方社交账号留言，通常 2 个工作日内回复。</div>
+            </div>
+        </div>
+
+        <div class="ending-note">
+            <span>© 2025 · 信息页</span>
+            <span>如需直接访问，可前往 <a href="https://cn-cns-jisu.com" class="link-embed">极速电竞</a></span>
+        </div>
+    </div>
+</body>
+</html>
